@@ -1,0 +1,272 @@
+#omnilore-studio-root {
+  position: fixed;
+  right: 16px;
+  bottom: 16px;
+  z-index: 2147483640;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  color: #1f2430;
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+#omnilore-studio-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 15px;
+  border: 2px solid #8b5a1a;
+  border-radius: 999px;
+  background: #d6a542;
+  color: #1f1709;
+  font-weight: 700;
+  font-size: 13px;
+  cursor: pointer;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+  transition: transform 0.12s ease, background 0.15s ease;
+}
+
+#omnilore-studio-toggle:hover {
+  transform: translateY(-1px);
+  background: #e1b24e;
+}
+
+#omnilore-studio-panel {
+  width: 360px;
+  max-width: calc(100vw - 32px);
+  max-height: calc(100vh - 48px);
+  display: flex;
+  flex-direction: column;
+  background: #fbf9f5;
+  border: 2px solid #8b5a1a;
+  border-radius: 14px;
+  box-shadow: 0 12px 36px rgba(0, 0, 0, 0.32);
+  overflow: hidden;
+}
+
+#omnilore-studio-panel.is-hidden {
+  display: none;
+}
+
+.os-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 14px;
+  background: #231c14;
+  color: #f9eed4;
+}
+
+.os-title {
+  font-weight: 700;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.os-header-actions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.os-lang-btn {
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(249, 238, 212, 0.35);
+  color: #f9eed4;
+  font-size: 11px;
+  font-weight: 700;
+  padding: 2px 7px;
+  border-radius: 6px;
+  cursor: pointer;
+  line-height: 1.3;
+}
+
+.os-lang-btn:hover {
+  background: rgba(255, 255, 255, 0.24);
+}
+
+.os-close {
+  background: transparent;
+  border: none;
+  color: #f9eed4;
+  font-size: 18px;
+  line-height: 1;
+  cursor: pointer;
+  padding: 2px 6px;
+  border-radius: 6px;
+}
+
+.os-close:hover {
+  background: rgba(255, 255, 255, 0.14);
+}
+
+.os-body {
+  padding: 12px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  overflow-y: auto;
+}
+
+.os-status-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.os-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 3px 8px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 600;
+  background: #ece6dc;
+  color: #4f463a;
+}
+
+.os-pill.is-ok {
+  background: #dff4e5;
+  color: #145a2c;
+}
+
+.os-pill.is-warn {
+  background: #fdf1d6;
+  color: #7d5008;
+}
+
+.os-section {
+  border: 1px solid #dfd6c7;
+  border-radius: 10px;
+  padding: 10px;
+  background: #ffffff;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.os-section-title {
+  font-size: 12px;
+  font-weight: 700;
+  color: #5c4b32;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.os-row {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.os-check-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+}
+
+.os-btn {
+  flex: 1 1 auto;
+  padding: 7px 10px;
+  border-radius: 8px;
+  border: 1.5px solid #c9bea9;
+  background: #f6f2ea;
+  color: #241e16;
+  font-weight: 600;
+  font-size: 12px;
+  cursor: pointer;
+  text-align: center;
+  transition: background 0.12s ease, opacity 0.12s ease;
+}
+
+.os-btn:hover:not(:disabled) {
+  background: #ede5d6;
+}
+
+.os-btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.os-btn-primary {
+  background: #d6a542;
+  border-color: #8b5a1a;
+  color: #1f1709;
+}
+
+.os-btn-primary:hover:not(:disabled) {
+  background: #e1b24e;
+}
+
+.os-btn-turbo {
+  background: #1d7a46;
+  border-color: #12542f;
+  color: #ffffff;
+}
+
+.os-btn-turbo:hover:not(:disabled) {
+  background: #228e52;
+}
+
+.os-btn-danger {
+  background: #d94141;
+  border-color: #9e2626;
+  color: #ffffff;
+}
+
+.os-textarea {
+  width: 100%;
+  box-sizing: border-box;
+  min-height: 82px;
+  padding: 8px;
+  border: 1.5px solid #cfc4b0;
+  border-radius: 8px;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 11px;
+  resize: vertical;
+  background: #fcfbf9;
+  color: #1f2430;
+}
+
+.os-check {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  color: #3a3126;
+  cursor: pointer;
+  user-select: none;
+}
+
+.os-log {
+  max-height: 120px;
+  overflow-y: auto;
+  background: #1b1917;
+  color: #e8e2d8;
+  border-radius: 8px;
+  padding: 8px;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 11px;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+.os-hint {
+  font-size: 11px;
+  color: #6b5e4a;
+  margin: 0;
+}
+
+/* Highlight Omnilore's Save button after auto-fill */
+.omnilore-studio-save-ready {
+  box-shadow: 0 0 0 3px #d6a542, 0 0 16px rgba(214, 165, 66, 0.75) !important;
+  animation: osPulse 1.4s ease-in-out infinite;
+}
+
+@keyframes osPulse {
+  0%, 100% { box-shadow: 0 0 0 3px #d6a542, 0 0 10px rgba(214, 165, 66, 0.55); }
+  50% { box-shadow: 0 0 0 5px #f0c05a, 0 0 22px rgba(214, 165, 66, 0.95); }
+}
